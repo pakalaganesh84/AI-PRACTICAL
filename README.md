@@ -119,4 +119,3 @@ Marwadi University
 ---
 
 ⭐ If you find this repository useful, consider giving it a star!
-# AI-PRACTICALS
